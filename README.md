@@ -6,6 +6,13 @@ encoder features, while retaining the original image-token path and action
 head. Optional Qwen LoRA and per-embodiment state/action-interface training can
 be enabled or ablated independently.
 
+## Action-side reader experiment
+
+[Run the isolated action-reader tests and matched comparison](experiments/action_reader/README.md).
+This optional source-checkout experiment compares action queries over fine patches
+with a per-camera summary and an independently fitted control. The original
+training commands below still target the early Qwen readers.
+
 ## Start here
 
 - [Training, ablations, checkpoints and setup](groot_spatial/TRAINING.md)
