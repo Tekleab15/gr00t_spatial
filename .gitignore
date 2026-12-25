@@ -15,6 +15,7 @@ downloads/
 eggs/
 .eggs/
 lib/
+drice
 lib64/
 parts/
 sdist/
@@ -25,6 +26,8 @@ share/python-wheels/
 .installed.cfg
 *.egg
 MANIFEST
+/drive_download/
+/reports/local/
 
 # PyInstaller
 #   Usually these files are written by a python script from a template
